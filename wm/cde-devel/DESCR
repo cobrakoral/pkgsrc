@@ -1,0 +1,8 @@
+The Common Desktop Environment was created by a collaboration of Sun, HP, IBM,
+DEC, SCO, Fujitsu and Hitachi. Used on a selection of commercial UNIXs, it is
+now available as open-source software for the first time.
+
+This package provides development snapshots of CDE for users and developers
+who want to use upstream changes between official releases.
+
+See share/doc/cde/README.pkgsrc and README.netbsd for setup instructions.

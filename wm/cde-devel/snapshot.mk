@@ -1,0 +1,4 @@
+# $NetBSD$
+
+CDE_REVISION=	bf39abe48912c2296f5af6dc4abaf296a5ebad27
+CDE_VERSION=	2.5.3.502

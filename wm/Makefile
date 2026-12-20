@@ -20,6 +20,7 @@ SUBDIR+=	bsetroot
 SUBDIR+=	bspwm
 SUBDIR+=	ccsm
 SUBDIR+=	cde
+SUBDIR+=	cde-devel
 SUBDIR+=	chunkwm
 SUBDIR+=	coma
 SUBDIR+=	compiz
